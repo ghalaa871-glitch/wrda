@@ -1,0 +1,36 @@
+body {
+
+background-color: #FFF8FA;
+
+color: #800040;
+}
+
+h1, h2 {
+
+color: #A64D79;
+}
+
+p {
+
+color: #800040;
+}
+
+button {
+
+background-color: #F4C2D7;
+
+color: #800040;
+
+border: 1px solid #D9A0B5;
+
+border-radius: 8px;
+}
+
+input {
+
+background-color: #FFFFFF;
+
+border: 1px solid #D9A0B5;
+
+color: #800040;
+}

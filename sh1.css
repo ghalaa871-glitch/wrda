@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+/* الإعدادات العامة */
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: Tahoma,Arial, , sans-serif;
+background: #FFFFFF;
+color: #542D3A;
+direction: rtl;
+}
+/* شريط التنقل */
+.navbar {
+height: 95px;
+padding: 0 9%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+background: #FFFFFF;
+border-bottom: 1px solid #F5E6EB;
+}
+/* شعار المتجر */
+.logo {
+display: flex;
+align-items: center;
+gap: 10px;
+text-decoration: none;
+color: #A64D65;
+font-size: 32px;
+font-weight: 800;
+}
+.logo-icon {
+font-size: 25px;
+color: #D58A9F;
+}
+/* روابط القائمة */
+.nav-links {
+display: flex;
+gap: 45px;
+list-style: none;
+}
+.nav-links a {
+text-decoration: none;
+color: #603C48;
+font-size: 16px;
+transition: 0.3s;
+}
+.nav-links a:hover {
+color: #C87991;
+}
+/* القسم الرئيسي */
+.hero {
+min-height: 690px;
+padding: 65px 12%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 60px;
+overflow: hidden;
+background:
+    radial-gradient(circle at 85% 45%,
+    #FCEEF2 0%, #FFFFFF 45%);
+}
+/* النص الترحيبي */
+.hero-content {
+flex: 1;
+max-width: 540px;
+}
+.small-title {
+display: flex;
+align-items: center;
+gap: 12px;
+color: #A64D65;
+font-size: 15px;
+margin-bottom: 28px;
+}
+.small-title span {
+width: 30px;
+height: 2px;
+background: #D58A9F;
+}
+/* العنوان الرئيسي */
+.hero h1 {
+font-size: 65px;
+line-height: 1.6;
+font-weight: 800;
+color: #542D3A;
+margin-bottom: 20px;
+}
+.hero h1 span {
+color: #B65F78;
+}
+/* وصف المتجر */
+.hero-content > p {
+font-size: 17px;
+line-height: 2.2;
+color: #826A72;
+max-width: 440px;
+}
+/* العبارة السفلية */
+.hero-line {
+display: flex;
+align-items: center;
+gap: 15px;
+margin-top: 35px;
+}
+.hero-line span {
+width: 45px;
+height: 1px;
+background: #C87991;
+}
+.hero-line p {
+color: #A64D65;
+font-size: 13px;
+}
+/* مساحة الوردة */
+.hero-art {
+flex: 1;
+max-width: 440px;
+height: 480px;
+position: relative;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+/* الدائرة الوردية */
+.art-circle {
+position: absolute;
+width: 360px;
+height: 360px;
+border-radius: 50%;
+background: #F9E1E8;
+opacity: 0.8;
+}
+/* إطار الوردة */
+.flower-frame {
+width: 330px;
+height: 400px;
+position: relative;
+z-index: 1;
+background: #FFFFFF;
+border: 1px solid #E9C4CF;
+border-radius: 180px 180px 10px 10px;
+display: flex;
+justify-content: center;
+align-items: center;
+
+box-shadow: 0 20px 60px rgba(166,77,101,0.10);
+}
+.flower-frame svg {
+width: 90%;
+height: 90%;
+}
+/* تذييل الصفحة */
+.footer {
+background-color: #A64D65;
+color: #FFFFFF;
+padding: 40px 9% 15px;
+}
+/* محتويات التذييل */
+.footer-content {
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+gap: 30px;
+padding-bottom: 30px;
+}
+/* شعار أسفل الصفحة */
+.footer-logo {
+font-size: 28px;
+font-weight: bold;
+}
+.footer-logo p {
+font-size: 13px;
+font-weight: normal;
+margin-top: 8px;
+color: #FCE4EC;
+}
+/* معلومات التواصل */
+.footer-contact h3 {
+font-size: 18px;
+margin-bottom: 12px;
+}
+.footer-contact p {
+font-size: 14px;
+}
+.footer-contact a {
+color: #FCE4EC;
+text-decoration: none;
+}
+.footer-contact a:hover {
+text-decoration: underline;
+}
+/* حقوق الموقع */
+.footer-bottom {
+border-top: 1px solid rgba(255,255,255,0.3);
+text-align: center;
+padding-top: 15px;
+font-size: 13px;
+color: #FCE4EC;
+}
+
+
+
+/* توافق التصميم مع الجوال */
+@media (max-width: 768px) {
+.navbar {
+    height: auto;
+    padding: 20px 5%;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.nav-links {
+    gap: 18px;
+}
+
+.nav-links a {
+    font-size: 13px;
+}
+
+.hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 55px 7%;
+    gap: 30px;
+}
+
+.hero-content {
+    width: 100%;
+}
+
+.small-title,
+.hero-line {
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 43px;
+}
+
+.hero-content > p {
+    font-size: 15px;
+}
+
+.hero-art {
+    width: 100%;
+    height: 400px;
+}
+
+.flower-frame {
+    width: 270px;
+    height: 340px;
+}
+
+.art-circle {
+    width: 290px;
+    height: 290px;
+}
+
+.footer-content {
+    flex-direction: column;
+    text-align: center;
+}
+
+
